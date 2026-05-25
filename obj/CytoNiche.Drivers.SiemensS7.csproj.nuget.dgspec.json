@@ -1,0 +1,304 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Drivers.SiemensS7\\CytoNiche.Drivers.SiemensS7.csproj": {}
+  },
+  "projects": {
+    "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Drivers.SiemensS7\\CytoNiche.Drivers.SiemensS7.csproj": {
+      "version": "1.2.2-alpha",
+      "restore": {
+        "projectUniqueName": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Drivers.SiemensS7\\CytoNiche.Drivers.SiemensS7.csproj",
+        "projectName": "CytoNiche.Drivers.SiemensS7",
+        "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Drivers.SiemensS7\\CytoNiche.Drivers.SiemensS7.csproj",
+        "packagesPath": "C:\\Users\\lucif\\.nuget\\packages\\",
+        "outputPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Drivers.SiemensS7\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "d:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lucif\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj": {
+                "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj"
+              },
+              "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\CytoNiche.Platform.Runtime.csproj": {
+                "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\CytoNiche.Platform.Runtime.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "S7netplus": {
+              "target": "Package",
+              "version": "[0.20.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj": {
+      "version": "1.2.2-alpha",
+      "restore": {
+        "projectUniqueName": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj",
+        "projectName": "CytoNiche.Platform.Abstractions",
+        "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj",
+        "packagesPath": "C:\\Users\\lucif\\.nuget\\packages\\",
+        "outputPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "d:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lucif\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Grpc.Core.Api": {
+              "target": "Package",
+              "version": "[2.76.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\CytoNiche.Platform.Runtime.csproj": {
+      "version": "1.2.2-alpha",
+      "restore": {
+        "projectUniqueName": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\CytoNiche.Platform.Runtime.csproj",
+        "projectName": "CytoNiche.Platform.Runtime",
+        "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\CytoNiche.Platform.Runtime.csproj",
+        "packagesPath": "C:\\Users\\lucif\\.nuget\\packages\\",
+        "outputPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Runtime\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "d:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\lucif\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj": {
+                "projectPath": "D:\\Code\\Gitee\\cytov2\\src\\Platform\\CytoNiche.Platform.Abstractions\\CytoNiche.Platform.Abstractions.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
